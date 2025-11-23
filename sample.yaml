@@ -1,0 +1,14 @@
+sample:
+  name: Zane Systems nRF9151
+tests:
+  sample.cellular.lwm2m_client:
+    sysbuild: true
+    build_only: true
+    integration_platforms:
+      - nrf9151dk/nrf9151/ns
+    platform_allow:
+      - nrf9151dk/nrf9151/ns
+    tags:
+      - ci_build
+      - sysbuild
+      - ci_samples_cellular
